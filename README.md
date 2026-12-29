@@ -21,6 +21,7 @@ Proje mühendisliğinde kullandığım AutoCAD LISP araçları
 - `ADR`: Blokta `ADRES` etiketli attribute varsa adres oraya yazılır, yoksa `ADRES-ETIKET` layer'ında yazı oluşturulur.
 - `ADR` aynı adresin daha önce kullanılıp kullanılmadığını kontrol etmez. Devam ederken başlangıç numarasını doğru girin.
 - Adresli bir blok kopyalanırsa kopya da adresli görünür. Önce `ADRSIL` ile temizleyin.
-- `TOP`: Daire çevreleri toplama katılmaz. Z değeri 0 olmayan objeler için uyarı verir. İlgili bölgeleri seçili olarak kullanıcıya gösterir.
+- `TOP`: Daire çevreleri toplama katılmaz. Z değeri 0 olmayan objeler için uyarı verir. İlgili bölgeleri seçili olarak kullanıcıya gösterir. Z değerini otomatik olarak sıfırlayacak şekilde düzenleyebilirsiniz, ben projelerde elle düzeltmek istediğim için böyle bir yol izledim.
+- `TOP`: Projenin hangi ölçüde çizildiğini sorar, toplam sonucunu her zaman metre olarak verir. 
 
 
